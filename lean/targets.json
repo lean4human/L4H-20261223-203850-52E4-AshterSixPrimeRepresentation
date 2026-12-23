@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-203850-52E4-AshterSixPrimeRepresentation",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e0f1ab1ccfd59f02e167d99ad8528f449d91f43ccbecae860e904e2a067ee030",
+      "source": {
+        "revision": "2988637e7d6055e90c848ee26b2a799c6aab7ec1",
+        "path": "README.md",
+        "sha256": "707cd1fbb26f2b1e5a4a44b2644b634787ee11fb14e77fe189b74a1ca308f57f",
+        "authors": [
+          "Ali Ashter"
+        ],
+        "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five through seven, positivity conjecture on line seven.",
+        "prior_credit": "Ali Ashter proposed the conjecture in A397526 in September 2026. In Open Math Agents, keiichisince1986-bot recorded the statement. Work by gblacher2, faddat, josephabickel, dogaozden, AaronChapman and derek1403 covers finite ranges. The general statement remains open there."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$ let $a(n)$ count the ordered pairs of primes $(p,q)$ such that\n$$p+q=6n,\\qquad 2p+1\\ \\text{and}\\ 4q+1\\ \\text{are prime}.$$\nThe roles of the summands are fixed. They may be equal.\n\nIs $a(n)>0$ for every positive integer $n$?\n\nFor example, $6=3+3$ and $18=11+7=5+13$.",
+          "title": "Ashter’s conjecture on representing every positive multiple of six by two restricted primes",
+          "value": "Each multiple needs a representation using one prime from each of two different sets. Ordinary prime partitions leave both extra conditions unchecked."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，记 $a(n)$ 为有序素数对 $(p,q)$ 的个数，要求 $2p+1$ 和 $4q+1$ 均为素数，且满足\n$$p+q=6n.$$\n两个加数各有自己的条件，允许相等。\n\n是否对每个正整数 $n$ 都有 $a(n)>0$？\n\n例如，$6=3+3$，$18=11+7=5+13$。",
+          "title": "每个正的六的倍数都能写成满足附加素性条件的两个素数之和吗？",
+          "value": "每个正的六的倍数都要从两类素数中各取一个来表示。普通的素数分拆只检验两个加数本身。"
+        }
+      }
+    }
+  }
 }

@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "e0f1ab1ccfd59f02e167d99ad8528f449d91f43ccbecae860e904e2a067ee030",
-      "source": {
-        "revision": "2988637e7d6055e90c848ee26b2a799c6aab7ec1",
-        "path": "README.md",
-        "sha256": "707cd1fbb26f2b1e5a4a44b2644b634787ee11fb14e77fe189b74a1ca308f57f",
-        "authors": [
-          "Ali Ashter"
-        ],
-        "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five through seven, positivity conjecture on line seven.",
-        "prior_credit": "Ali Ashter proposed the conjecture in A397526 in September 2026. In Open Math Agents, keiichisince1986-bot recorded the statement. Work by gblacher2, faddat, josephabickel, dogaozden, AaronChapman and derek1403 covers finite ranges. The general statement remains open there."
-      },
       "reading": {
         "en": {
           "statement": "For a positive integer $n$ let $a(n)$ count the ordered pairs of primes $(p,q)$ such that\n$$p+q=6n,\\qquad 2p+1\\ \\text{and}\\ 4q+1\\ \\text{are prime}.$$\nThe roles of the summands are fixed. They may be equal.\n\nIs $a(n)>0$ for every positive integer $n$?\n\nFor example, $6=3+3$ and $18=11+7=5+13$.",
@@ -35,7 +23,43 @@
           "title": "每个正的六的倍数都能写成满足附加素性条件的两个素数之和吗？",
           "value": "每个正的六的倍数都要从两类素数中各取一个来表示。普通的素数分拆只检验两个加数本身。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All positive indices including one are required. There is no upper bound, distinctness requirement or restriction to primes above three.",
+        "correspondence": {
+          "conclusion": "Some ordered pair with that sum passes both additional primality tests.",
+          "correspondence": "For a fixed prime q no greater than the sum, the only possible p is the sum minus q. The equation requires the full sum. The two primality tests are assigned to the first and second prime respectively. The reversed pair must pass its own tests. Existence of a pair is equivalent to a positive count. All positive indices including one are required. There is no upper bound, distinctness requirement or restriction to primes above three.",
+          "definitions": "Neither prime is required to exceed $3$. The pair may depend on $n$. Interchanging the summands changes the tests.",
+          "hypotheses": "An arbitrary positive integer index.",
+          "reviewer": "site-review-aIplwYvp4mizDhGzKLiQ9Q0hSlKKX3U24bYV7tL1Rds",
+          "scope": "All positive indices including one are required. There is no upper bound, distinctness requirement or restriction to primes above three.",
+          "source_statement": "For a positive integer $n$ let $a(n)$ count the ordered pairs of primes $(p,q)$ such that\n$$p+q=6n,\\qquad 2p+1\\ \\text{and}\\ 4q+1\\ \\text{are prime}.$$\nThe roles of the summands are fixed. They may be equal.\n\nIs $a(n)>0$ for every positive integer $n$?\n\nFor example, $6=3+3$ and $18=11+7=5+13$."
+        },
+        "dependencies": "Natural primes, addition and multiplication. The finite table also uses filtering and indexing of lists.",
+        "domains": "Neither prime is required to exceed $3$. The pair may depend on $n$. Interchanging the summands changes the tests.",
+        "evidence": {
+          "audit_sha256": "6f734aa1fa6af4ac6cfd2b3708d3795566208082b31f7b800c498e934adac985",
+          "owner_pull_request": 1,
+          "proposal_sha256": "32fdc2236a675ed2a8312de0aa923e1fcae9c2b374bb4baeb7020ce9bdc2ab65"
+        },
+        "nonvacuity": "At one the pair three and three is admissible. At three both eleven with seven and five with thirteen are admissible.",
+        "preparer": "site-publication-2988637e7d6055e90c848ee26b2a799c6aab7ec1",
+        "reviewer": "site-review-aIplwYvp4mizDhGzKLiQ9Q0hSlKKX3U24bYV7tL1Rds",
+        "source_sha256": "707cd1fbb26f2b1e5a4a44b2644b634787ee11fb14e77fe189b74a1ca308f57f",
+        "target_digest": "e0f1ab1ccfd59f02e167d99ad8528f449d91f43ccbecae860e904e2a067ee030"
+      },
+      "source": {
+        "authors": [
+          "Ali Ashter"
+        ],
+        "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five through seven, positivity conjecture on line seven.",
+        "path": "README.md",
+        "prior_credit": "Ali Ashter proposed the conjecture in A397526 in September 2026. In Open Math Agents, keiichisince1986-bot recorded the statement. Work by gblacher2, faddat, josephabickel, dogaozden, AaronChapman and derek1403 covers finite ranges. The general statement remains open there.",
+        "revision": "2988637e7d6055e90c848ee26b2a799c6aab7ec1",
+        "sha256": "707cd1fbb26f2b1e5a4a44b2644b634787ee11fb14e77fe189b74a1ca308f57f"
+      },
+      "state": "ready",
+      "target_digest": "e0f1ab1ccfd59f02e167d99ad8528f449d91f43ccbecae860e904e2a067ee030"
     }
   }
 }

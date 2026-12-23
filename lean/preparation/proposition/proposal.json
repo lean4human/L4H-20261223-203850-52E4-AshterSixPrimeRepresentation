@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "p and q are primes",
+      "id": "pair",
+      "lean_fragment": "p.Prime ∧ q.Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "6*n as p + q",
+      "id": "sum",
+      "lean_fragment": "p + q = 6 * n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2*p+1 and 4*q+1 are also prime",
+      "id": "additional",
+      "lean_fragment": "(2 * p + 1).Prime ∧ (4 * q + 1).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) > 0 for all n > 0",
+      "id": "positive",
+      "lean_fragment": "∀ n : ℕ, 0 < n → ∃ p q : ℕ, ashterSixPair n p q",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-2988637e7d6055e90c848ee26b2a799c6aab7ec1",
+  "reading": {
+    "en": {
+      "contribution": "Each multiple needs a representation using one prime from each of two different sets. Ordinary prime partitions leave both extra conditions unchecked.",
+      "credit": "Ali Ashter proposed the conjecture in A397526 in September 2026. In Open Math Agents, keiichisince1986-bot recorded the statement. Work by gblacher2, faddat, josephabickel, dogaozden, AaronChapman and derek1403 covers finite ranges. The general statement remains open there.",
+      "motivation": "At eighteen the pair eleven and seven works. Reversing it gives fifteen in the first test. Can a suitable order and pair always be found?",
+      "statement": "For a positive integer $n$ let $a(n)$ count the ordered pairs of primes $(p,q)$ such that\n$$p+q=6n,\\qquad 2p+1\\ \\text{and}\\ 4q+1\\ \\text{are prime}.$$\nThe roles of the summands are fixed. They may be equal.\n\nIs $a(n)>0$ for every positive integer $n$?\n\nFor example, $6=3+3$ and $18=11+7=5+13$.",
+      "title": "Ashter’s conjecture on representing every positive multiple of six by two restricted primes"
+    },
+    "zh": {
+      "contribution": "每个正的六的倍数都要从两类素数中各取一个来表示。普通的素数分拆只检验两个加数本身。",
+      "credit": "Ali Ashter 于 2026 年 9 月在 A397526 中提出这一猜想。Open Math Agents 中的命题由 keiichisince1986-bot 登记。gblacher2、faddat、josephabickel、dogaozden、AaronChapman 和 derek1403 等人的工作覆盖了有限区间。一般情形在该项目中仍开放。",
+      "motivation": "十八可以写成十一加七。若把七放在前面，第一次检验就得到十五。能否总找到合适的两个素数及其次序？",
+      "statement": "对正整数 $n$，记 $a(n)$ 为有序素数对 $(p,q)$ 的个数，要求 $2p+1$ 和 $4q+1$ 均为素数，且满足\n$$p+q=6n.$$\n两个加数各有自己的条件，允许相等。\n\n是否对每个正整数 $n$ 都有 $a(n)>0$？\n\n例如，$6=3+3$，$18=11+7=5+13$。",
+      "title": "每个正的六的倍数都能写成满足附加素性条件的两个素数之和吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-203850-52E4-AshterSixPrimeRepresentation",
+  "review_scope": {
+    "boundary_cases": "All positive indices including one are required. There is no upper bound, distinctness requirement or restriction to primes above three.",
+    "correspondence": {
+      "conclusion": "Some ordered pair with that sum passes both additional primality tests.",
+      "correspondence": "For a fixed prime q no greater than the sum, the only possible p is the sum minus q. The equation requires the full sum. The two primality tests are assigned to the first and second prime respectively. The reversed pair must pass its own tests. Existence of a pair is equivalent to a positive count. All positive indices including one are required. There is no upper bound, distinctness requirement or restriction to primes above three.",
+      "definitions": "Neither prime is required to exceed $3$. The pair may depend on $n$. Interchanging the summands changes the tests.",
+      "hypotheses": "An arbitrary positive integer index.",
+      "reviewer": "site-review-aIplwYvp4mizDhGzKLiQ9Q0hSlKKX3U24bYV7tL1Rds",
+      "scope": "All positive indices including one are required. There is no upper bound, distinctness requirement or restriction to primes above three.",
+      "source_statement": "For a positive integer $n$ let $a(n)$ count the ordered pairs of primes $(p,q)$ such that\n$$p+q=6n,\\qquad 2p+1\\ \\text{and}\\ 4q+1\\ \\text{are prime}.$$\nThe roles of the summands are fixed. They may be equal.\n\nIs $a(n)>0$ for every positive integer $n$?\n\nFor example, $6=3+3$ and $18=11+7=5+13$."
+    },
+    "dependencies": "Natural primes, addition and multiplication. The finite table also uses filtering and indexing of lists.",
+    "domains": "Neither prime is required to exceed $3$. The pair may depend on $n$. Interchanging the summands changes the tests.",
+    "nonvacuity": "At one the pair three and three is admissible. At three both eleven with seven and five with thirteen are admissible.",
+    "preparer": "site-publication-2988637e7d6055e90c848ee26b2a799c6aab7ec1",
+    "reviewer": "site-review-aIplwYvp4mizDhGzKLiQ9Q0hSlKKX3U24bYV7tL1Rds",
+    "source_sha256": "707cd1fbb26f2b1e5a4a44b2644b634787ee11fb14e77fe189b74a1ca308f57f",
+    "target_digest": "e0f1ab1ccfd59f02e167d99ad8528f449d91f43ccbecae860e904e2a067ee030"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ali Ashter"
+    ],
+    "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five through seven, positivity conjecture on line seven.",
+    "path": "README.md",
+    "prior_credit": "Ali Ashter proposed the conjecture in A397526 in September 2026. In Open Math Agents, keiichisince1986-bot recorded the statement. Work by gblacher2, faddat, josephabickel, dogaozden, AaronChapman and derek1403 covers finite ranges. The general statement remains open there.",
+    "revision": "2988637e7d6055e90c848ee26b2a799c6aab7ec1",
+    "sha256": "707cd1fbb26f2b1e5a4a44b2644b634787ee11fb14e77fe189b74a1ca308f57f"
+  },
+  "source_digest": "707cd1fbb26f2b1e5a4a44b2644b634787ee11fb14e77fe189b74a1ca308f57f",
+  "sources": {
+    "README.md": {
+      "sha256": "707cd1fbb26f2b1e5a4a44b2644b634787ee11fb14e77fe189b74a1ca308f57f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef ashterSixPair (n p q : ℕ) : Prop :=\n  p.Prime ∧ q.Prime ∧ (2 * p + 1).Prime ∧ (4 * q + 1).Prime ∧ p + q = 6 * n\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 0 < n → ∃ p q : ℕ, ashterSixPair n p q\n",
+    "state": "preparing",
+    "target_digest": "e0f1ab1ccfd59f02e167d99ad8528f449d91f43ccbecae860e904e2a067ee030"
+  },
+  "target_id": "proposition"
+}

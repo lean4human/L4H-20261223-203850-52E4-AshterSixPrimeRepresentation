@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero and one are excluded by primality; both summands equal three is permitted at the first positive index.",
+      "clause": "pair",
+      "conclusion": "Every represented pair satisfies both primality tests and the assigned sum equality in the other conjuncts.",
+      "definitions": "Nat.Prime is the ordinary positive-integer primality predicate; ashterSixPair uses it on each coordinate.",
+      "dependencies": "Mathlib.Data.Nat.Prime.Defs supplies primality on naturals; the assigned file typechecks.",
+      "hypotheses": "Both p and q are required to be prime in the representation; no distinctness assumption occurs in the source.",
+      "nonvacuity": "At index one the pair the pair with coordinates three and three satisfies all four primality tests with sum six.",
+      "quantifiers": "Natural numbers p and q vary independently as the first and second summands.",
+      "scope_and_credit": "Line five of the fixed A397526 entry by Ali Ashter specifies the two primes and no order symmetry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For index one the total is six and both summands equal three; index zero is excluded by each positive-index target.",
+      "clause": "sum",
+      "conclusion": "The equality the sum of the two primes equals six times the index fixes exactly the total rather than an approximate or merely divisible sum.",
+      "definitions": "The right side six times the index is the positive multiple of six in the source, measured in natural numbers.",
+      "dependencies": "The natural-number addition, multiplication and equality are available in the pinned Lean environment.",
+      "hypotheses": "No additional bound on either summand is needed, since positive primes summing to six times the index force the individual bounds.",
+      "nonvacuity": "For index three the checked pairs (5,13) and (11,7) both have total eighteen.",
+      "quantifiers": "For each natural index n the sum condition is checked for the selected ordered p and q.",
+      "scope_and_credit": "Line five of Ashter revision twenty uses precisely six times the index as the ordered sum.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Swapping p and q need not preserve the additional prime conditions, and equality of p and q is allowed.",
+      "clause": "additional",
+      "conclusion": "The two conjuncts require the exact images from the source, with their roles preserved.",
+      "definitions": "The first image is twice the first prime plus one and the second is four times the second prime plus one; both use ordinary natural arithmetic.",
+      "dependencies": "The imported Nat.Prime predicate is applied separately to each computed natural number.",
+      "hypotheses": "Primality of both images is required in addition to primality of their original summands.",
+      "nonvacuity": "At eighteen the pairs (11,7) and (5,13) give (23,29) and (11,53), respectively.",
+      "quantifiers": "The separate tests apply to the chosen first prime p and second prime q for each index.",
+      "scope_and_credit": "Ashter line five supplies both tests; the example values on line eleven independently match.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is excluded; index one is attained by the equal prime pair the pair with coordinates three and three.",
+      "clause": "positive",
+      "conclusion": "The existential pair conclusion is exactly equivalent to strict positivity of the count for every positive index, without relaxing a primality test.",
+      "definitions": "Positivity of the finite ordered count is equivalent to existence of a valid pair.",
+      "dependencies": "Natural primality, addition and multiplication suffice to express the closed conjecture.",
+      "hypotheses": "The only index hypothesis is a positive index, and the witnesses must satisfy the two original and two additional prime tests.",
+      "nonvacuity": "The examples at six and eighteen provide genuine instances without deciding the unbounded claim.",
+      "quantifiers": "All positive natural indices n are considered and for each one the two primes may depend on n.",
+      "scope_and_credit": "Line seven introduces Ashter’s conjecture; the pinned external OMA statement also quantifies over all positive n, with unsolved cases.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "32fdc2236a675ed2a8312de0aa923e1fcae9c2b374bb4baeb7020ce9bdc2ab65",
+  "repository": "lean4human/L4H-20261223-203850-52E4-AshterSixPrimeRepresentation",
+  "reviewer_operation": "site-review-aIplwYvp4mizDhGzKLiQ9Q0hSlKKX3U24bYV7tL1Rds",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lines five and seven define the represented pairs and ask for positivity at every positive index. For each such index the bounded representation set is nonempty exactly when the Lean existential holds, preserving both primes, asymmetric tests, exact equality and allowance of equal coordinates.",
+  "source_digest": "707cd1fbb26f2b1e5a4a44b2644b634787ee11fb14e77fe189b74a1ca308f57f",
+  "target_id": "proposition"
+}
